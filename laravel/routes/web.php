@@ -35,6 +35,8 @@ Route::middleware('auth')->group(function () {
     Route::put('/perfil', [PerfilController::class, 'atualizar'])->name('perfil.atualizar');
     Route::put('/perfil/preferencias', [PerfilController::class, 'preferencias'])->name('perfil.preferencias');
     Route::put('/perfil/senha', [PerfilController::class, 'senha'])->name('perfil.senha');
+    Route::view('/provisao', 'provisao')->name('provisao');
+
 });
 
 Route::middleware('guest')->group(function () {

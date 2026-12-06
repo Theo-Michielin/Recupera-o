@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+}
+.containermaior{
+    display:flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.linha{
+    flex:1;
+}
+.linha--verde{
+    background-color: #0c756c;
+}
