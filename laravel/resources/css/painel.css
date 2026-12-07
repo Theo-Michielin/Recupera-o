@@ -395,6 +395,22 @@ h1, h2, p { margin: 0; }
 .meta-nova strong { margin-top: 12px; font-size: 10px; color: #476963; }
 .meta-nova small { margin-top: 4px; font-size: 7px; }
 
+.provisao{
+    display:flex;
+    padding:10px;
+    border:1px solid transparent;
+    position: center;
+    border-radius: 20px;
+    justify-content: center;
+    background-color: white;
+    color: var(--green-700);
+    font-weight: 700;
+}
+
+.provisao:hover{
+    background-color: rgb(218, 216, 216);
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 800px) {
     .sidebar, .topbar { display: none; }

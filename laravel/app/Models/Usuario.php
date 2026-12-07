@@ -34,6 +34,11 @@ class Usuario extends Authenticatable
         return $this->hasMany(Meta::class);
     }
 
+    public function provisoes()
+    {
+        return $this->hasMany(Provisoes::class);
+    }
+
     public function primeiroNome(): string
     {
         return explode(' ', trim($this->nome))[0];

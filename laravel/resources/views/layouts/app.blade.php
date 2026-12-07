@@ -36,7 +36,12 @@
                     {{ $item['nome'] }}
                 </a>
             @endforeach
+
         </nav>
+
+        <a href="{{ route('provisao') }}" class="provisao">
+            Provisões
+        </a>
 
         <form action="{{ route('usuario.logout') }}" method="POST">
             @csrf
