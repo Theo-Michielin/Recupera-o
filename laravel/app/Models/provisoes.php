@@ -1,10 +1,15 @@
 <?php
 
 namespace App\Models;
+
 use Illuminate\Database\Eloquent\Model;
 
-class Provisoes extends Model {
+class Provisoes extends Model
+{
+    protected $table = 'provisoes';
+
     protected $fillable = [
+        'usuario_id',
         'nome',
         'descricao',
         'modo',
@@ -13,5 +18,11 @@ class Provisoes extends Model {
         'frequencia',
         'datainicio',
         'datafim'
+    ];
+
+    protected $casts = [
+        'valor' => 'float',
+        'datainicio' => 'date',
+        'datafim' => 'date',
     ];
 }

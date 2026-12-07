@@ -5,6 +5,7 @@ use App\Http\Controllers\MovimentacaoController;
 use App\Http\Controllers\PerfilController;
 use App\Http\Controllers\PlanejamentoController;
 use App\Http\Controllers\PrincipalController;
+use App\Http\Controllers\ProvisoesController;
 use App\Http\Controllers\UsuarioController;
 use App\Http\Controllers\VisaoGeralController;
 use Illuminate\Support\Facades\Auth;
@@ -35,7 +36,8 @@ Route::middleware('auth')->group(function () {
     Route::put('/perfil', [PerfilController::class, 'atualizar'])->name('perfil.atualizar');
     Route::put('/perfil/preferencias', [PerfilController::class, 'preferencias'])->name('perfil.preferencias');
     Route::put('/perfil/senha', [PerfilController::class, 'senha'])->name('perfil.senha');
-    Route::view('/provisao', 'provisao')->name('provisao');
+    Route::get('/provisao', [ProvisoesController::class, 'index'])->name('provisao');
+    Route::post('/provisao', [ProvisoesController::class, 'store'])->name('provisao.salvar');
 
 });
 

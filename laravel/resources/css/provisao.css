@@ -1,23 +1,182 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
-    display: flex;
-    overflow: hidden;
-    flex-direction: column;
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #173a36;
 }
-.containermaior{
-    display:flex;
+
+.containermaior {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: flex;
     flex-direction: column;
     height: 100vh;
 }
-.linha{
-    flex:1;
+
+.linha {
+    flex: 1;
 }
-.linha--verde{
+
+.linha--verde {
     background-color: #0c756c;
 }
 
+.Tabela_teste {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(1100px, 92%);
+    height: min(760px, 90vh);
+    padding: 20px;
+    overflow-y: auto;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    background-color: #f5f2f2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.botao_formulario {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background-color: #0c756c;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.coluna {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #d8e2df;
+    border-radius: 12px;
+    background: white;
+}
+
+.coluna h2 {
+    margin-bottom: 12px;
+}
+
+.provisao-item {
+    display: grid;
+    gap: 6px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e1e9e7;
+}
+
+.provisao-item:last-child {
+    border-bottom: 0;
+}
+
+.vazio,
+.provisao-item small {
+    color: #71817e;
+}
+
+.janela[hidden] {
+    display: none;
+}
+
+.janela {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.janela__caixa {
+    position: relative;
+    width: min(520px, 100%);
+    max-height: 90vh;
+    padding: 24px;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: white;
+}
+
+.janela__caixa h2 {
+    margin-bottom: 16px;
+}
+
+.fecharFormulario {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    border: 0;
+    background: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.janela__caixa form {
+    display: grid;
+    gap: 12px;
+}
+
+.janela__caixa label {
+    display: grid;
+    gap: 5px;
+}
+
+.janela__caixa input,
+.janela__caixa select {
+    width: 100%;
+    min-height: 38px;
+    padding: 7px;
+    border: 1px solid #cbd8d5;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.erro {
+    color: #b42318;
+}
+
+.salvarFormulario {
+    min-height: 40px;
+    border: 0;
+    border-radius: 6px;
+    background: #0c756c;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 650px) {
+    .colunas {
+        grid-template-columns: 1fr;
+    }
+
+    .Tabela_teste {
+        width: 94%;
+        height: 92vh;
+        padding: 14px;
+    }
+}
